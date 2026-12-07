@@ -1,285 +1,285 @@
 {
- "checked": "2026-11-30T19:05:54Z",
+ "checked": "2026-12-07T19:12:09Z",
  "method": "Weekly automated check: fetched the start of each source and confirmed audio (HLS: playlist and a segment).",
  "results": {
-  "bbc-radio-4": {
+  "bbc-world-service": {
    "ok": true,
-   "ms": 365,
-   "note": "segment 206"
+   "ms": 1024,
+   "note": "200 audio/mpeg"
   },
   "noaa-wwg24": {
    "ok": true,
-   "ms": 622,
+   "ms": 1057,
    "note": "200 audio/mpeg"
   },
-  "nrk-sapmi": {
+  "bbc-radio-4": {
    "ok": true,
-   "ms": 581,
+   "ms": 1310,
+   "note": "segment 206"
+  },
+  "noaa-kec49": {
+   "ok": true,
+   "ms": 1514,
    "note": "200 audio/mpeg"
   },
   "cbc-north-iqaluit": {
    "ok": true,
-   "ms": 887,
+   "ms": 828,
    "note": "206 audio/mpeg"
-  },
-  "bbc-world-service": {
-   "ok": true,
-   "ms": 1279,
-   "note": "200 audio/mpeg"
-  },
-  "noaa-kec49": {
-   "ok": true,
-   "ms": 1405,
-   "note": "200 audio/mpeg"
   },
   "yle-sami": {
    "ok": true,
-   "ms": 580,
+   "ms": 795,
    "note": "200 audio/aacp"
+  },
+  "nrk-sapmi": {
+   "ok": true,
+   "ms": 1220,
+   "note": "200 audio/mpeg"
   },
   "bfbs-falklands": {
    "ok": true,
-   "ms": 951,
+   "ms": 1304,
    "note": "200 audio/aacp"
   },
   "bfbs-gurkha": {
    "ok": true,
-   "ms": 1118,
+   "ms": 1111,
    "note": "200 audio/aacp"
-  },
-  "wgxc": {
-   "ok": true,
-   "ms": 272,
-   "note": "200 audio/mpeg"
   },
   "radio-prague-intl": {
    "ok": true,
-   "ms": 697,
+   "ms": 1033,
    "note": "206 audio/mpeg"
   },
-  "vatican-radio": {
+  "wgxc": {
    "ok": true,
-   "ms": 1251,
+   "ms": 523,
    "note": "200 audio/mpeg"
   },
   "standing-wave": {
    "ok": true,
-   "ms": 363,
+   "ms": 433,
+   "note": "200 audio/mpeg"
+  },
+  "vatican-radio": {
+   "ok": true,
+   "ms": 1510,
    "note": "200 audio/mpeg"
   },
   "resonance-extra": {
    "ok": true,
-   "ms": 525,
-   "note": "200 audio/mpeg"
-  },
-  "riafc": {
-   "ok": true,
-   "ms": 582,
+   "ms": 586,
    "note": "200 audio/mpeg"
   },
   "radio-worm": {
    "ok": true,
-   "ms": 756,
+   "ms": 912,
+   "note": "200 audio/mpeg"
+  },
+  "riafc": {
+   "ok": true,
+   "ms": 968,
    "note": "200 audio/mpeg"
   },
   "cashmere-radio": {
    "ok": true,
-   "ms": 1187,
+   "ms": 1495,
    "note": "200 audio/mpeg"
   },
   "morseops-20": {
    "ok": true,
-   "ms": 1590,
+   "ms": 1336,
    "note": "200 audio/mpeg"
   },
   "orcasound-lab": {
    "ok": true,
-   "ms": 1136,
+   "ms": 927,
    "note": "segment 206"
   },
   "knr-radio": {
    "ok": true,
-   "ms": 1489,
+   "ms": 1852,
    "note": "200 audio/mpeg"
   },
   "sr-sapmi": {
-   "ok": null,
-   "ms": 1823,
-   "note": "200: blocked from the checker's network, not judged"
+   "ok": true,
+   "ms": 2521,
+   "note": "200 audio/mpeg"
   },
   "lincolnshire-poacher": {
    "ok": true,
-   "ms": 856,
+   "ms": 4158,
    "note": "206 audio/mpeg"
   },
   "uvb-76": {
    "ok": true,
-   "ms": 670,
+   "ms": 2517,
    "note": "206 audio/mpeg"
   },
   "hm01": {
    "ok": true,
-   "ms": 1128,
+   "ms": 8411,
    "note": "206 audio/mpeg"
   },
   "usaf-eam": {
    "ok": true,
-   "ms": 980,
-   "note": "206 audio/mpeg"
-  },
-  "chu-canada": {
-   "ok": true,
-   "ms": 956,
-   "note": "206 audio/mpeg"
-  },
-  "wwvh": {
-   "ok": true,
-   "ms": 966,
-   "note": "206 audio/mpeg"
-  },
-  "shannon-volmet": {
-   "ok": true,
-   "ms": 1016,
-   "note": "206 audio/mpeg"
-  },
-  "gander-volmet": {
-   "ok": true,
-   "ms": 1024,
-   "note": "206 audio/mpeg"
-  },
-  "shipping-forecast-2015": {
-   "ok": true,
-   "ms": 941,
-   "note": "206 audio/mpeg"
-  },
-  "bollettino-1977": {
-   "ok": true,
-   "ms": 2235,
-   "note": "206 audio/mpeg"
-  },
-  "uscg-nmc": {
-   "ok": true,
-   "ms": 2042,
-   "note": "206 audio/mpeg"
-  },
-  "prinsendam-sos": {
-   "ok": true,
-   "ms": 789,
-   "note": "206 audio/mpeg"
-  },
-  "afan-mcmurdo": {
-   "ok": true,
-   "ms": 6569,
-   "note": "206 audio/mpeg"
-  },
-  "lra36": {
-   "ok": true,
-   "ms": 1165,
-   "note": "206 audio/mpeg"
-  },
-  "bbc-midwinter-2023": {
-   "ok": true,
-   "ms": 968,
-   "note": "206 audio/mpeg"
-  },
-  "night-of-nights": {
-   "ok": true,
-   "ms": 2965,
-   "note": "206 audio/mpeg"
-  },
-  "svalbard-storm": {
-   "ok": true,
-   "ms": 530,
-   "note": "206 audio/mpeg"
-  },
-  "ham-palmer-1974": {
-   "ok": true,
-   "ms": 1273,
-   "note": "206 audio/mpeg"
-  },
-  "radio-pyongyang-1975": {
-   "ok": true,
-   "ms": 629,
-   "note": "206 audio/mpeg"
-  },
-  "pyramiden": {
-   "ok": true,
-   "ms": 983,
-   "note": "206 audio/mpeg"
-  },
-  "voice-of-korea-2024": {
-   "ok": true,
-   "ms": 975,
+   "ms": 6234,
    "note": "206 audio/mpeg"
   },
   "swedish-rhapsody": {
    "ok": true,
-   "ms": 10788,
+   "ms": 11113,
    "note": "206 audio/mpeg"
+  },
+  "afan-mcmurdo": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "wwvh": {
+   "ok": true,
+   "ms": 13328,
+   "note": "206 audio/mpeg"
+  },
+  "chu-canada": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "shannon-volmet": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "gander-volmet": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "night-of-nights": {
+   "ok": false,
+   "ms": 223,
+   "note": "502 text/html; charset=utf-8"
+  },
+  "prinsendam-sos": {
+   "ok": false,
+   "ms": 72,
+   "note": "502 text/html; charset=utf-8"
+  },
+  "lra36": {
+   "ok": false,
+   "ms": 80,
+   "note": "502 text/html; charset=utf-8"
+  },
+  "shipping-forecast-2015": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "bollettino-1977": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "uscg-nmc": {
+   "ok": true,
+   "ms": 14722,
+   "note": "206 audio/mpeg"
+  },
+  "svalbard-storm": {
+   "ok": true,
+   "ms": 7576,
+   "note": "206 audio/mpeg"
+  },
+  "bbc-midwinter-2023": {
+   "ok": false,
+   "ms": 15000,
+   "note": "AbortError"
+  },
+  "ham-palmer-1974": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "pyramiden": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
+  },
+  "radio-pyongyang-1975": {
+   "ok": false,
+   "ms": 15001,
+   "note": "AbortError"
   },
   "kcbs-sinuiju": {
    "ok": true,
-   "ms": 1065,
+   "ms": 10441,
+   "note": "206 audio/mpeg"
+  },
+  "voice-of-korea-2024": {
+   "ok": false,
+   "ms": 15000,
+   "note": "AbortError"
+  },
+  "voice-of-mongolia": {
+   "ok": true,
+   "ms": 6328,
    "note": "206 audio/mpeg"
   },
   "furusato-no-kaze": {
-   "ok": true,
-   "ms": 1074,
-   "note": "206 audio/mpeg"
+   "ok": false,
+   "ms": 15000,
+   "note": "AbortError"
   },
   "tibet-pbs": {
    "ok": true,
-   "ms": 811,
-   "note": "206 audio/mpeg"
-  },
-  "interval-signals-1991": {
-   "ok": true,
-   "ms": 691,
+   "ms": 9728,
    "note": "206 audio/mpeg"
   },
   "radio-australia-2000": {
    "ok": true,
-   "ms": 1020,
+   "ms": 1722,
    "note": "206 audio/mpeg"
   },
-  "france-inter-lw": {
+  "interval-signals-1991": {
    "ok": true,
-   "ms": 1039,
-   "note": "206 audio/mpeg"
-  },
-  "voice-of-mongolia": {
-   "ok": true,
-   "ms": 1158,
+   "ms": 1309,
    "note": "206 audio/mpeg"
   },
   "whistlers-london": {
    "ok": true,
-   "ms": 817,
+   "ms": 2574,
    "note": "206 audio/mpeg"
   },
-  "loma-prieta-kgo": {
+  "france-inter-lw": {
    "ok": true,
-   "ms": 954,
-   "note": "206 audio/mpeg"
-  },
-  "dawn-chorus-alberta": {
-   "ok": true,
-   "ms": 1058,
+   "ms": 11137,
    "note": "206 audio/mpeg"
   },
   "alaska-chorus": {
    "ok": true,
-   "ms": 1157,
+   "ms": 2026,
    "note": "206 audio/mpeg"
   },
-  "omega-tones": {
+  "loma-prieta-kgo": {
    "ok": true,
-   "ms": 713,
+   "ms": 5878,
+   "note": "206 audio/mpeg"
+  },
+  "dawn-chorus-alberta": {
+   "ok": true,
+   "ms": 6553,
    "note": "206 audio/mpeg"
   },
   "voyager-jupiter": {
    "ok": true,
-   "ms": 933,
+   "ms": 3429,
+   "note": "206 audio/mpeg"
+  },
+  "omega-tones": {
+   "ok": true,
+   "ms": 7787,
    "note": "206 audio/mpeg"
   }
  }
